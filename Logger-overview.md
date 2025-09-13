@@ -4,9 +4,9 @@ C++ type: Logger class
 
 ## Internal private members
 
-* `std::mutex` m_mutex: used for thread locking when operating on internal members
-* `std::atomic<gw::log::LogLevel>` m_log_level: used to determine what is the max log level which will be printed to output stream (default std::cout)
-* `std::atomic<bool>` m_should_color_log_level_message: used to determine if the logger should print log level message colored or not
+* `std::mutex` m_mutex => used for thread locking when operating on internal members
+* `std::atomic<gw::log::LogLevel>` m_log_level => used to determine what is the max log level which will be printed to output stream (default std::cout)
+* `std::atomic<bool>` m_should_color_log_level_message => used to determine if the logger should print log level message colored or not
 
 ## Default values
 
