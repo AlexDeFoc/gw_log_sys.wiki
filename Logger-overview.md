@@ -10,7 +10,7 @@ C++ type: Logger class
 
 ## Default values
 
-* m_log_level: gw::log::LogLevel::None
+* m_log_level = gw::log::LogLevel::None
 * m_should_color_log_level_message = true
 
 ## Types provided
