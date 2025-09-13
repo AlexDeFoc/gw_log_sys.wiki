@@ -8,9 +8,25 @@ C++ type: Logger class
 * std::atomic<gw::log::LogLevel> m_log_level: used to determine what is the max log level which will be printed to output stream (default std::cout)
 * std::atomic<bool> m_should_color_log_level_message: used to determine if the logger should print log level message colored or not
 
+## Default values
+
+* m_log_level: gw::log::LogLevel::None
+* m_should_color_log_level_message = true
+
 ## Types provided
 
-* Handle: this is just an alias to Logger type
+### Handle
+
+Description: this is just an alias to Logger type
+
+### LoggerConfig
+
+Description: used to store values for Logger members in one place
+
+#### Members
+
+* log_level
+* should_color_log_level_message 
 
 ## Methods provided
 
