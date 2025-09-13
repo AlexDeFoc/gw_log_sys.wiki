@@ -17,7 +17,7 @@ C++ type: Message class
 
 ## Types provided
 
-### LoggerConfig
+### MessageConfig
 
 Description: used to store values for Logger members in one place
 
