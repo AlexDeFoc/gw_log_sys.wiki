@@ -47,10 +47,10 @@ Action: configures internal members which were provided in the LoggerConfig stru
 
 Important notice:
 
-* If you do not set a certain member of the LoggerConfig structure and you pass it to the method, it will be considered that you default
-initialized that member.
-* E.g. setting m_should_color_log_level_message = false, but not log_level, when actually log_level will be automatically set to
-gw::log::LogLevel::None
+* If you do not set a certain member of the LoggerConfig structure and you pass it to the method,
+it will be considered that you default initialized that member.
+* E.g. setting m_should_color_log_level_message = false, but not log_level, when actually log_level
+will be automatically set to gw::log::LogLevel::None
 ```
 
 ### Getters
