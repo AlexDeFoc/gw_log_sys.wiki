@@ -25,8 +25,8 @@ Description: used to store values for Logger members in one place
 
 #### Members
 
-* gw::log::LogLevel log_level
-* bool should_color_log_level_message
+* `gw::log::LogLevel` log_level
+* `bool` should_color_log_level_message
 
 ## Methods provided
 
