@@ -2,7 +2,7 @@
 
 * [Logger overview](https://github.com/AlexDeFoc/gw_log_sys/wiki/Logger-overview)
 * [Logger methods](https://github.com/AlexDeFoc/gw_log_sys/wiki/Logger-overview#methods-provided)
-* [Logger handle](https://github.com/AlexDeFoc/gw_log_sys/wiki/Logger-overview#types-provided)
+* [Logger handle](https://github.com/AlexDeFoc/gw_log_sys/wiki/Logger-overview#handle)
 * [Logger code examples](https://github.com/AlexDeFoc/gw_log_sys/wiki/Logger-overview)
 
 # Object type: Message
