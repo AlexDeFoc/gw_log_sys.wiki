@@ -8,4 +8,5 @@
 # Object type: Message
 
 * [Message overview](https://github.com/AlexDeFoc/gw_log_sys/wiki/Message-overview)
-* [Message methods](https://github.com/AlexDeFoc/gw_log_sys/wiki/Message-overview)
+* [Message methods](https://github.com/AlexDeFoc/gw_log_sys/wiki/Message-overview#methods-provided)
+* [Logger config structure](https://github.com/AlexDeFoc/gw_log_sys/wiki/Message-overview#messageconfig)
