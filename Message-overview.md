@@ -26,3 +26,93 @@ Description: used to store values for Logger members in one place
 * `std::string` text
 * `gw::log::LogLevel` log_level
 * `bool` should_color_log_level_message
+
+## Methods provided
+
+### General methods
+
+#### configure
+
+```
+Arguments: const gw::log::MessageConfig&
+
+Returns: void
+
+Action: configures internal members which were provided in the MessageConfig structure
+
+Important notice:
+
+* If you do not set a certain member of the MessageConfig structure and you pass it to the method,
+it will be considered that you default initialized that member.
+* E.g. setting m_should_color_log_level_message = false, but not log_level, when actually log_level
+will be automatically set to gw::log::LogLevel::None
+```
+
+### Getters
+
+#### getText
+
+```
+Arguments: void
+
+Returns: value inside m_text
+```
+
+#### getLogLevel
+
+```
+Arguments: void
+
+Returns: value inside m_log_level
+```
+
+#### getLogLevelMessage
+
+```
+Arguments: void
+
+Returns: std::string_view
+
+Action: based on the store value inside m_log_level it will return a log level message.
+        E.g. [INFO] for m_log_level = gw::log::LogLevel::Info
+```
+
+#### getShouldColorLogLevelMessageStatus
+
+```
+Arguments: void
+
+Returns: value inside m_should_color_log_level_message
+```
+
+### Setters
+
+#### setText
+
+```
+Arguments: std::string_view
+
+Returns: void
+
+Action: sets m_text
+```
+
+#### setLogLevel
+
+```
+Arguments: gw::log::LogLevel
+
+Returns: void
+
+Action: sets m_log_level
+```
+
+#### setShouldColorLogLevelMessageStatus
+
+```
+Arguments: bool
+
+Returns: void
+
+Action: sets m_should_color_log_level_message
+```
