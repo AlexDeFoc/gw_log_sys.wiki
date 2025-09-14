@@ -16,6 +16,15 @@ std::string m_prefix_color_error : contains the literal string
 std::string m_prefix_color_debug : contains the literal string
 ```
 
+# Code examples
+
+## Changing default prefix
+
+```
+gw::log::Defaults::Handle& defaults_handle = gw::log::Defaults::getHandle();
+
+defaults_handle.setPrefix(gw::log::Level::Info, "[info]"); // this will change all instances of the prefix used by the info log level
+```
 # Default values
 
 ```
