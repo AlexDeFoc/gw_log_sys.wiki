@@ -119,3 +119,48 @@ Return:
 Action:
 * returns this->m_log_level
 ```
+
+# Code examples
+
+## Changing log Level
+
+```
+// Setting
+msg.setLogLevel(gw::log::Level::Info);
+
+// Checking
+msg.getLogLevel();
+```
+
+## Changing prefix
+
+```
+// Changing log level
+msg.setLogLevel(gw::log::Level::Info); // using Info level color
+
+// Changing prefix
+msg.setPrefix("[REQUEST]");
+
+// Checking
+msg.getPrefix();
+```
+
+## Changing prefix color
+
+```
+// Changing log level
+msg.setLogLevel(gw::log::Level::Info); // using Info level color
+
+// Changing prefix color
+msg.setPrefix("\x1b[31"); // ansi red color
+
+// Checking
+msg.getPrefix();
+```
+
+## Changing text
+```
+msg.setText("This is a text msg!");
+
+msg.getText();
+```
