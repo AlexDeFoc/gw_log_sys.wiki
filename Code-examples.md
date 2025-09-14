@@ -1,4 +1,5 @@
-# Without threads, async, futures
+## [Message](https://github.com/AlexDeFoc/gw_log_sys/wiki/Message#code-examples)
 
-## [Message](https://github.com/AlexDeFoc/gw_log_sys/wiki/Logger#code-examples)
-## [Logger]()
+## [Logger](https://github.com/AlexDeFoc/gw_log_sys/wiki/Logger#code-examples)
+
+## [Defaults](https://github.com/AlexDeFoc/gw_log_sys/wiki/Defaults#code-examples)
