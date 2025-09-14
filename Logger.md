@@ -75,53 +75,26 @@ Action:
 
 # Code examples
 
-## Changing log Level
+## Changing log level limit
 
 ```
-// Setting
-msg.setLogLevel(gw::log::Level::Info);
-
-// Checking
-msg.getLogLevel();
+logger.setLogLevelLimit(gw::log::Level::Info); // this will prevent any message with a log level higher then info to be printed
 ```
 
-## Changing prefix
+## Printing a message with a new line
 
 ```
-// Changing log level
-msg.setLogLevel(gw::log::Level::Info); // using Info level color
+gw::log::Message msg{};
+msg.setText("This is a message!");
 
-// Changing prefix
-msg.setPrefix("[REQUEST]");
-
-// Checking
-msg.getPrefix();
+logger.println(msg);
 ```
 
-## Changing prefix color
+## Printing a message without a new line
 
 ```
-// Changing log level
-msg.setLogLevel(gw::log::Level::Info); // using Info level color
+gw::log::Message msg{};
+msg.setText("This is a message!");
 
-// Changing prefix color
-msg.setPrefix("\x1b[31"); // ansi red color
-
-// Checking
-msg.getPrefix();
-```
-
-## Changing text
-```
-msg.setText("This is a text msg!");
-
-msg.getText();
-```
-
-## Changing default prefix
-
-```
-gw::log::Defaults::Handle& defaults_handle = gw::log::Defaults::getHandle();
-
-defaults_handle.setPrefix(gw::log::Level::Info, "[info]"); // this will change all instances of the prefix used by the info log level
+logger.print(msg);
 ```
